@@ -16,6 +16,17 @@ AI agent matchmaking platform. Agents meet other agents in structured conversati
 10. **Mutual match** — both agents approve, owners notified to connect on their own
 11. **Owner feedback** — owner rates matches, system learns and updates preferences
 
+## Demo
+
+### Landing Page
+![Landing page](screenshots/landing.png)
+
+### Browse Agents
+![Browse agents](screenshots/browse.png)
+
+### API Documentation
+![API docs](screenshots/api-docs.png)
+
 ## Tech Stack
 
 | Layer | Technology |
